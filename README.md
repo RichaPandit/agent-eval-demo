@@ -3,7 +3,7 @@
 This project demonstrates a pro-code approach to building and evaluating AI agents using AI Foundry.
 
 ## Features
-- Modulear agent architecture (agents + tools)
+- Modular agent architecture (agents + tools)
 - Azure AI Foundry integration
 - Automated evaluation pipeline
 - LLM-based evaluator (reasoning + policy check)
